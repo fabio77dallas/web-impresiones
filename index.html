@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiarioExpress24 | Impresiones, Copias y Papelería</title>
+    <meta name="description" content="DiarioExpress24 - Tu centro de impresiones, fotocopias, escaneo, papelería, sellos y libros contables. Av. Andrés Bello, Caracas.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['"DM Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg: #f0fdf4;
+            --fg: #14532d;
+            --muted: #6b7280;
+            --accent: #16a34a;
+            --card: #ffffff;
+            --border: #bbf7d0;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--fg);
+            background: var(--bg);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* --- Animaciones --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInRight {
+            from { opacity: 0; transform: translateX(40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .animate-on-scroll.from-left {
+            transform: translateX(-40px);
+        }
+        .animate-on-scroll.from-left.visible {
+            transform: translateX(0);
+        }
+        .animate-on-scroll.from-right {
+            transform: translateX(40px);
+        }
+        .animate-on-scroll.from-right.visible {
+            transform: translateX(0);
+        }
+
+        /* --- Hero --- */
+        .hero-bg {
+            background: linear-gradient(135deg, #052e16 0%, #14532d 40%, #166534 70%, #15803d 100%);
+            background-size: 200% 200%;
+            animation: gradient-shift 8s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(circle at 20% 80%, rgba(34,197,94,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(74,222,128,0.1) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(34,197,94,0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2322c55e' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        /* --- WhatsApp flotante --- */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 9999;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #25D366;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+            animation: float 3s ease-in-out infinite;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1) !important;
+            box-shadow: 0 6px 30px rgba(37,211,102,0.6);
+        }
+        .whatsapp-float::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: #25D366;
+            animation: pulse-ring 2s ease-out infinite;
+            z-index: -1;
+        }
+
+        /* --- Scroll to top --- */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 96px;
+            right: 28px;
+            z-index: 9998;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--fg);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(20px);
+            transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+        }
+        .scroll-top-btn.show {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+        .scroll-top-btn:hover {
+            background: var(--accent);
+        }
+
+        /* --- Nav --- */
+        .nav-solid {
+            background: rgba(255,255,255,0.97) !important;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08) !important;
+            backdrop-filter: blur(12px);
+        }
+        .nav-solid .nav-link { color: var(--fg) !important; }
+        .nav-solid .nav-link:hover { color: var(--accent) !important; }
+        .nav-solid .nav-logo { color: var(--fg) !important; }
+
+        /* --- Tarjetas servicio --- */
+        .service-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #16a34a, #22c55e);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: left;
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 40px rgba(22,163,74,0.12);
+            border-color: #22c55e;
+        }
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+            color: #15803d;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(-5deg);
+            background: linear-gradient(135deg, #16a34a, #22c55e);
+            color: white;
+        }
+
+        /* --- Productos --- */
+        .product-card {
+            border-radius: 20px;
+            overflow: hidden;
+            background: var(--card);
+            border: 1px solid var(--border);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(22,163,74,0.15);
+        }
+        .product-card img {
+            transition: transform 0.5s ease;
+        }
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+
+        /* --- Precios --- */
+        .price-row {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            padding: 0.875rem 1.25rem;
+            border-bottom: 1px solid #f0fdf4;
+            transition: background 0.2s ease;
+            align-items: center;
+        }
+        .price-row:hover {
+            background: #f0fdf4;
+        }
+        .price-category {
+            background: linear-gradient(135deg, #14532d, #166534);
+            color: white;
+            padding: 0.75rem 1.25rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        /* --- Contacto botones --- */
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            border-radius: 14px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-decoration: none;
+        }
+        .contact-btn:hover {
+            transform: translateY(-3px);
+        }
+        .contact-btn:active {
+            transform: translateY(0);
+        }
+
+        /* --- Mobile menu --- */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .mobile-menu.open {
+            max-height: 400px;
+        }
+
+        /* --- Decoración giratoria --- */
+        .deco-spin {
+            animation: spin-slow 20s linear infinite;
+        }
+
+        /* --- Reducir movimiento si el usuario lo prefiere --- */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .animate-on-scroll {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-body">
+
+    <!-- ===================== NAVEGACIÓN ===================== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: transparent;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="nav-logo flex items-center gap-2 text-white transition-colors duration-300">
+                    <div class="w-9 h-9 rounded-lg bg-brand-500 flex items-center justify-center">
+                        <i class="fa-solid fa-print text-white text-sm"></i>
+                    </div>
+                    <span class="font-heading font-bold text-lg leading-tight">Diario<span class="text-brand-400">Express</span>24</span>
+                </a>
+
+                <!-- Links escritorio -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#inicio" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Inicio</a>
+                    <a href="#servicios" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Servicios</a>
+                    <a href="#productos" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Productos</a>
+                    <a href="#precios" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Precios</a>
+                    <a href="#ubicacion" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Ubicación</a>
+                    <a href="#contacto" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Contacto</a>
+                </div>
+
+                <!-- CTA escritorio -->
+                <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido" target="_blank" rel="noopener"
+                   class="hidden lg:inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-xl font-heading font-semibold text-sm transition-all duration-200 hover:shadow-lg hover:shadow-brand-500/25">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Enviar archivos
+                </a>
+
+                <!-- Hamburger móvil -->
+                <button id="menu-toggle" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Abrir menú de navegación">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+
+            <!-- Menú móvil -->
+            <div id="mobile-menu" class="mobile-menu lg:hidden">
+                <div class="pb-4 pt-2 space-y-1 border-t border-white/10">
+                    <a href="#inicio" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Inicio</a>
+                    <a href="#servicios" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Servicios</a>
+                    <a href="#productos" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Productos</a>
+                    <a href="#precios" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Precios</a>
+                    <a href="#ubicacion" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Ubicación</a>
+                    <a href="#contacto" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Contacto</a>
+                    <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido" target="_blank" rel="noopener"
+                       class="block mx-3 mt-3 text-center bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-xl font-heading font-semibold text-sm transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-2"></i>Enviar archivos por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="inicio" class="hero-bg min-h-screen flex items-center relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Texto -->
+                <div class="relative z-10" style="animation: fadeInLeft 1s ease forwards;">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
+                        <span class="text-brand-300 text-sm font-medium">Abierto hoy de 8:00 AM a 4:00 PM</span>
+                    </div>
+                    <h1 class="font-heading font-900 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-[1.1] mb-6">
+                        Impresiones,<br>
+                        <span class="text-brand-400">Copias</span> y<br>
+                        mucho más.
+                    </h1>
+                    <p class="text-white/70 text-lg sm:text-xl max-w-lg mb-8 leading-relaxed font-light">
+                        Servicio rápido y profesional para tus documentos, libros contables, sellos y todo lo que necesites imprimir. Av. Andrés Bello, Caracas.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20enviar%20archivos%20para%20imprimir" target="_blank" rel="noopener"
+                           class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-2xl font-heading font-bold text-base transition-all duration-200 hover:shadow-xl hover:shadow-brand-500/30 hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            Enviar archivos por WhatsApp
+                        </a>
+                        <a href="#servicios" class="inline-flex items-center justify-center gap-2 border-2 border-white/30 hover:border-white/60 text-white px-8 py-4 rounded-2xl font-heading font-semibold text-base transition-all duration-200 hover:-translate-y-0.5">
+                            Ver servicios
+                            <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Elemento decorativo -->
+                <div class="hidden lg:flex items-center justify-center relative" style="animation: fadeInRight 1s ease 0.3s forwards; opacity:0;">
+                    <div class="relative">
+                        <!-- Círculo decorativo -->
+                        <div class="w-80 h-80 xl:w-96 xl:h-96 rounded-full border-2 border-brand-500/20 flex items-center justify-center deco-spin">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-brand-500/40"></div>
+                            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-brand-400/30"></div>
+                            <div class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-brand-300/40"></div>
+                        </div>
+                        <!-- Icono central -->
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-48 h-48 xl:w-56 xl:h-56 rounded-3xl bg-white/5 backdrop-blur-sm border border-white/10 flex items-center justify-center">
+                                <i class="fa-solid fa-print text-7xl xl:text-8xl text-brand-400/60"></i>
+                            </div>
+                        </div>
+                        <!-- Elementos flotantes -->
+                        <div class="absolute -top-4 -right-4 w-20 h-20 rounded-2xl bg-brand-500/20 backdrop-blur-sm border border-brand-500/20 flex items-center justify-center" style="animation: float 4s ease-in-out infinite 0.5s;">
+                            <i class="fa-solid fa-file-lines text-2xl text-brand-300"></i>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 w-20 h-20 rounded-2xl bg-brand-500/20 backdrop-blur-sm border border-brand-500/20 flex items-center justify-center" style="animation: float 4s ease-in-out infinite 1s;">
+                            <i class="fa-solid fa-stamp text-2xl text-brand-300"></i>
+                        </div>
+                        <div class="absolute top-1/2 -right-10 w-16 h-16 rounded-xl bg-brand-500/15 backdrop-blur-sm border border-brand-500/15 flex items-center justify-center" style="animation: float 3.5s ease-in-out infinite 1.5s;">
+                            <i class="fa-solid fa-book text-xl text-brand-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ola inferior -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full h-16 sm:h-20 lg:h-24">
+                <path d="M0 50C240 90 480 10 720 50C960 90 1200 10 1440 50V100H0V50Z" fill="#f0fdf4"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section id="servicios" class="py-20 lg:py-28 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Lo que hacemos</span>
+                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Nuestros Servicios</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">Todo lo que necesitas en un solo lugar, con calidad profesional y atención rápida.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Impresiones -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-print"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Impresiones BN / Color</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Impresiones en blanco y negro o a todo color con alta resolución y acabado profesional.</p>
+                </div>
+
+                <!-- Fotocopias -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-copy"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Fotocopias</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Copias rápidas y nítidas en blanco y negro o color. Desde una hoja hasta miles.</p>
+                </div>
+
+                <!-- Escaneo -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-scanner-image fa-solid fa-barcode"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Escaneo</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Digitalización de documentos en alta calidad. Formato PDF, JPG y más.</p>
+                </div>
+
+                <!-- Papelería -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-pen-ruler"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Papelería</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Cuadernos, carpetas, sobres, resmas de papel y todo tipo de material de oficina.</p>
+                </div>
+
+                <!-- Sellos -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-stamp"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Sellos</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Fabricación de sellos de goma personalizados. Marca Colop, calidad garantizada.</p>
+                </div>
+
+                <!-- Libros Contables -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Libros Contables</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Libros contables en forma continua, hojas sueltas y empastados. Juegos completos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRODUCTOS DESTACADOS ===================== -->
+    <section id="productos" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Catálogo</span>
+                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Productos Destacados</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">Conoce algunos de los productos que ofrecemos en DiarioExpress24.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Producto 1: Sellos -->
+                <div class="product-card animate-on-scroll from-left">
+                    <div class="overflow-hidden aspect-[4/3] bg-brand-50">
+                        <img src="https://z-cdn-media.chatglm.cn/files/1781decb-cfbd-467c-bff1-9f2dcc3c3a91.jpeg?auth_key=1878705184-6cf9416b110c49a3aa20992a7efcce25-0-ac975ff4bf03fffa59c709092f73661c"
+                             alt="Sellos Colop disponibles en DiarioExpress24"
+                             class="w-full h-full object-contain p-6"
+                             loading="lazy">
+                    </div>
+                    <div class="p-6 lg:p-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="w-10 h-10 rounded-lg bg-brand-100 flex items-center justify-center text-brand-700">
+                                <i class="fa-solid fa-stamp"></i>
+                            </span>
+                            <h3 class="font-heading font-bold text-xl text-brand-950">Sellos Personalizados</h3>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed mb-4">Sellos de la marca Colop, fabricados a medida. Ideales para empresas, profesionales y negocios. Diferentes tamaños y modelos disponibles.</p>
+                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20interesa%20cotizar%20un%20sello%20personalizado" target="_blank" rel="noopener"
+                           class="inline-flex items-center gap-2 text-brand-600 font-heading font-semibold text-sm hover:text-brand-700 transition-colors">
+                            Cotizar sello <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 2: Libros Contables -->
+                <div class="product-card animate-on-scroll from-right">
+                    <div class="overflow-hidden aspect-[4/3] bg-brand-50">
+                        <img src="https://z-cdn-media.chatglm.cn/files/40e79197-7c56-49ac-894d-6a40c4551094.jpeg?auth_key=1878705184-64950016febc407abf384283c645532a-0-eadeb654c7d3a1eb491d2867fddadf62"
+                             alt="Libros contables en forma continua y empastados"
+                             class="w-full h-full object-contain p-6"
+                             loading="lazy">
+                    </div>
+                    <div class="p-6 lg:p-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="w-10 h-10 rounded-lg bg-brand-100 flex items-center justify-center text-brand-700">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+                            <h3 class="font-heading font-bold text-xl text-brand-950">Libros Contables</h3>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed mb-4">Libros contables en forma continua, hojas sueltas y empastados. Juegos completos de 5 libros. Precios ajustados a la tasa BCV del día.</p>
+                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20interesa%20cotizar%20libros%20contables" target="_blank" rel="noopener"
+                           class="inline-flex items-center gap-2 text-brand-600 font-heading font-semibold text-sm hover:text-brand-700 transition-colors">
+                            Cotizar libros <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ESTADÍSTICAS ===================== -->
+    <section class="py-16 bg-brand-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-1/4 w-64 h-64 rounded-full bg-brand-400 blur-3xl"></div>
+            <div class="absolute bottom-0 right-1/4 w-48 h-48 rounded-full bg-brand-300 blur-3xl"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="animate-on-scroll">
+                    <div class="font-heading font-900 text-3xl sm:text-4xl lg:text-5xl text-white mb-1" data-count="10">0</div>
+                    <p class="text-brand-300 text-sm sm:text-base">Años de experiencia</p>
+                </div>
+                <div class="animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="font-heading font-900 text-3xl sm:text-4xl lg:text-5xl text-white mb-1" data-count="5000">0</div>
+                    <p class="text-brand-300 text-sm sm:text-base">Clientes satisfechos</p>
+                </div>
+                <div class="animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="font-heading font-900 text-3xl sm:text-4xl lg:text-5xl text-white mb-1" data-count="200">0</div>
+                    <p class="text-brand-300 text-sm sm:text-base">Pedidos diarios</p>
+                </div>
+                <div class="animate-on-scroll" style="transition-delay: 0.3s;">
+                    <div class="font-heading font-900 text-3xl sm:text-4xl lg:text-5xl text-white mb-1" data-count="100">0</div>
+                    <p class="text-brand-300 text-sm sm:text-base">Porcentaje calidad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== LISTA DE PRECIOS ===================== -->
+    <section id="precios" class="py-20 lg:py-28 bg-brand-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Transparencia total</span>
+                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Lista de Precios</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">Precios competitivos y justos. Los precios en libros contables se ajustan a la tasa BCV del día.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-brand-200 overflow-hidden shadow-lg shadow-brand-900/5 animate-on-scroll">
+                <!-- Encabezado de tabla -->
+                <div class="grid grid-cols-[1fr_auto] px-5 py-3 bg-brand-900 text-white">
+                    <span class="font-heading font-semibold text-sm">Servicio</span>
+                    <span class="font-heading font-semibold text-sm">Precio</span>
+                </div>
+                <!-- Los precios se generan dinámicamente con JavaScript -->
+                <div id="price-list-container"></div>
+                <!-- Nota -->
+                <div class="px-5 py-3 bg-brand-50 border-t border-brand-100">
+                    <p class="text-xs text-brand-700 flex items-start gap-2">
+                        <i class="fa-solid fa-circle-info mt-0.5 flex-shrink-0"></i>
+                        <span>Los precios de libros contables se calculan según la tasa BCV del día. Envía tu RIF o número de expediente para cotización exacta. Precios sujetos a cambios sin previo aviso.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== UBICACIÓN ===================== -->
+    <section id="ubicacion" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Visítanos</span>
+                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Ubicación y Horario</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">Estamos en Av. Andrés Bello, fácil acceso y estacionamiento cercano.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8 lg:gap-12">
+                <!-- Mapa -->
+                <div class="lg:col-span-3 rounded-2xl overflow-hidden border border-brand-200 shadow-lg shadow-brand-900/5 animate-on-scroll from-left">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Av+Andres+Bello,+Caracas,+Venezuela&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="400" style="border:0; display:block;"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de ubicación DiarioExpress24 en Av. Andrés Bello, Caracas">
+                    </iframe>
+                </div>
+
+                <!-- Info -->
+                <div class="lg:col-span-2 animate-on-scroll from-right">
+                    <div class="bg-brand-50 rounded-2xl p-6 lg:p-8 border border-brand-200 h-full flex flex-col">
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-6">Información</h3>
+
+                        <div class="space-y-5 flex-1">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700 flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-brand-950 text-sm">Dirección</p>
+                                    <p class="text-gray-600 text-sm">Av. Andrés Bello, Caracas, Venezuela</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700 flex-shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-brand-950 text-sm">Horario de Atención</p>
+                                    <p class="text-gray-600 text-sm">Lunes a Viernes</p>
+                                    <p class="text-brand-700 font-semibold text-sm">8:00 AM - 4:00 PM</p>
+                                    <p class="text-gray-400 text-xs mt-1">Sábados, Domingos y feriados: Cerrado</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700 flex-shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-brand-950 text-sm">Teléfono</p>
+                                    <a href="tel:+584143304978" class="text-brand-600 hover:text-brand-700 text-sm font-medium transition-colors">+58 414-330-4978</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700 flex-shrink-0">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-brand-950 text-sm">RIF</p>
+                                    <p class="text-gray-600 text-sm">J-404027505</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Indicador de estado -->
+                        <div class="mt-6 pt-5 border-t border-brand-200">
+                            <div id="status-badge" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium">
+                                <span id="status-dot" class="w-2.5 h-2.5 rounded-full"></span>
+                                <span id="status-text"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto" class="py-20 lg:py-28 bg-brand-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-brand-400 blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-60 h-60 rounded-full bg-brand-300 blur-3xl"></div>
+        </div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="animate-on-scroll">
+                <span class="inline-block text-brand-400 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Hablemos</span>
+                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-white mb-4">Contactanos Ahora</h2>
+                <p class="text-brand-200/70 text-lg leading-relaxed mb-10 max-w-xl mx-auto">Escríbenos por WhatsApp o llámanos. Respondemos rápido para que no pierdas tiempo.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-5 justify-center animate-on-scroll" style="transition-delay: 0.15s;">
+                <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener"
+                   class="contact-btn bg-[#25D366] hover:bg-[#20bd5a] text-white hover:shadow-xl hover:shadow-[#25D366]/30">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    WhatsApp
+                </a>
+                <a href="tel:+584143304978"
+                   class="contact-btn bg-white/10 hover:bg-white/20 text-white border border-white/20 hover:border-white/40 hover:shadow-xl">
+                    <i class="fa-solid fa-phone text-xl"></i>
+                    Llamar ahora
+                </a>
+            </div>
+
+            <p class="text-brand-300/50 text-sm mt-8 animate-on-scroll" style="transition-delay: 0.3s;">
+                <i class="fa-solid fa-bolt mr-1"></i>
+                Respuesta promedio: menos de 5 minutos durante horario laboral
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-brand-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Columna 1: Marca -->
+                <div class="sm:col-span-2 lg:col-span-1">
+                    <a href="#inicio" class="flex items-center gap-2 mb-4">
+                        <div class="w-9 h-9 rounded-lg bg-brand-500 flex items-center justify-center">
+                            <i class="fa-solid fa-print text-white text-sm"></i>
+                        </div>
+                        <span class="font-heading font-bold text-lg">Diario<span class="text-brand-400">Express</span>24</span>
+                    </a>
+                    <p class="text-brand-200/50 text-sm leading-relaxed mb-4">Tu centro de impresiones, copias, escaneo, papelería, sellos y libros contables en Caracas.</p>
+                    <p class="text-brand-200/30 text-xs">RIF: J-404027505</p>
+                </div>
+
+                <!-- Columna 2: Servicios -->
+                <div>
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Impresiones BN/Color</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Fotocopias</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Escaneo</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Papelería</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Sellos</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Libros Contables</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Enlaces -->
+                <div>
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Enlaces</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#inicio" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Inicio</a></li>
+                        <li><a href="#productos" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Productos</a></li>
+                        <li><a href="#precios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Precios</a></li>
+                        <li><a href="#ubicacion" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Ubicación</a></li>
+                        <li><a href="#contacto" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto -->
+                <div>
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Contacto</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-brand-200/50 text-sm">
+                            <i class="fa-solid fa-location-dot text-brand-500 w-4 text-center"></i>
+                            Av. Andrés Bello, Caracas
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <i class="fa-solid fa-phone text-brand-500 w-4 text-center"></i>
+                            <a href="tel:+584143304978" class="text-brand-200/50 hover:text-brand-300 transition-colors">+58 414-330-4978</a>
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <i class="fa-brands fa-whatsapp text-brand-500 w-4 text-center"></i>
+                            <a href="https://wa.me/584143304978" target="_blank" rel="noopener" class="text-brand-200/50 hover:text-brand-300 transition-colors">WhatsApp</a>
+                        </li>
+                        <li class="flex items-center gap-3 text-brand-200/50 text-sm">
+                            <i class="fa-solid fa-clock text-brand-500 w-4 text-center"></i>
+                            Lun - Vie: 8 AM - 4 PM
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra inferior -->
+        <div class="border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <p class="text-brand-200/30 text-xs text-center sm:text-left">
+                    &copy; <span id="current-year"></span> DiarioExpress24. Com C.A. Todos los derechos reservados.
+                </p>
+                <p class="text-brand-200/20 text-xs">
+                    Hecho con <i class="fa-solid fa-heart text-brand-500/50 mx-0.5"></i> en Caracas
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== BOTÓN FLOTANTE WHATSAPP ===================== -->
+    <a href="https://wa.me/584143304978?text=Hola%2C%20vengo%20de%20tu%20p%C3%A1gina%20web" target="_blank" rel="noopener"
+       class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+    <!-- ===================== BOTÓN SCROLL TO TOP ===================== -->
+    <button id="scroll-top" class="scroll-top-btn" aria-label="Volver arriba">
+        <i class="fa-solid fa-chevron-up text-sm"></i>
+    </button>
+
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // ============================================================
+        // LISTA DE PRECIOS — FÁCIL DE MODIFICAR
+        // Solo edita este array para actualizar los precios.
+        // Cada objeto tiene: categoria (nombre del grupo)
+        // e items (array con nombre y precio de cada servicio).
+        // ============================================================
+        const precios = [
+            {
+                categoria: "Impresiones",
+                items: [
+                    { nombre: "Impresión BN (hoja suelta)", precio: "0,50 $" },
+                    { nombre: "Impresión Color (hoja suelta)", precio: "1,50 $" },
+                    { nombre: "Impresión BN (forma continua)", precio: "0,40 $" },
+                    { nombre: "Impresión a doble cara BN", precio: "0,80 $" },
+                ]
+            },
+            {
+                categoria: "Fotocopias",
+                items: [
+                    { nombre: "Fotocopia BN (hoja suelta)", precio: "0,30 $" },
+                    { nombre: "Fotocopia Color (hoja suelta)", precio: "1,00 $" },
+                    { nombre: "Fotocopias (100+ hojas BN)", precio: "0,25 $" },
+                    { nombre: "Fotocopias (500+ hojas BN)", precio: "0,20 $" },
+                ]
+            },
+            {
+                categoria: "Escaneo y Digitalización",
+                items: [
+                    { nombre: "Escaneo por hoja (BN)", precio: "0,50 $" },
+                    { nombre: "Escaneo por hoja (Color)", precio: "1,00 $" },
+                    { nombre: "Digitalización de legajo completo", precio: "Consultar" },
+                ]
+            },
+            {
+                categoria: "Papelería",
+                items: [
+                    { nombre: "Resma papel carta BN (500 hojas)", precio: "Consultar" },
+                    { nombre: "Resma papel carta Color (500 hojas)", precio: "Consultar" },
+                    { nombre: "Carpeta manila", precio: "Consultar" },
+                    { nombre: "Sobre carta", precio: "Consultar" },
+                ]
+            },
+            {
+                categoria: "Libros Contables (Tasa BCV)",
+                items: [
+                    { nombre: "Forma Continua 100 formularios", precio: "BCV x 35 / 40,60" },
+                    { nombre: "Actas Empastadas 100 hojas", precio: "BCV x 10 / 11,60" },
+                    { nombre: "Juego 5 Libros Empastados", precio: "BCV x 30 / 34,60" },
+                    { nombre: "Otros formatos contables", precio: "Consultar" },
+                ]
+            },
+            {
+                categoria: "Sellos",
+                items: [
+                    { nombre: "Sello Colop pequeño", precio: "Consultar" },
+                    { nombre: "Sello Colop mediano", precio: "Consultar" },
+                    { nombre: "Sello Colop grande", precio: "Consultar" },
+                    { nombre: "Recarga de tinta para sello", precio: "Consultar" },
+                ]
+            },
+            {
+                categoria: "Empastado y Encuadernación",
+                items: [
+                    { nombre: "Empastado simple", precio: "Consultar" },
+                    { nombre: "Empastado con lomo", precio: "Consultar" },
+                    { nombre: "Anillado (plástico/metal)", precio: "Consultar" },
+                ]
+            }
+        ];
+        // ============================================================
+        // FIN DE LA LISTA DE PRECIOS
+        // ============================================================
+
+
+        // --- Renderizar la lista de precios ---
+        function renderPriceList() {
+            const container = document.getElementById('price-list-container');
+            if (!container) return;
+
+            let html = '';
+            precios.forEach(cat => {
+                html += `<div class="price-category">${cat.categoria}</div>`;
+                cat.items.forEach(item => {
+                    const esConsultar = item.precio.toLowerCase() === 'consultar';
+                    html += `
+                        <div class="price-row">
+                            <span class="text-gray-700 text-sm">${item.nombre}</span>
+                            <span class="${esConsultar ? 'text-brand-600 font-medium' : 'text-brand-950 font-heading font-semibold'} text-sm whitespace-nowrap ml-4">
+                                ${esConsultar ? '<i class="fa-solid fa-circle-info mr-1 text-xs"></i>' : ''}${item.precio}
+                            </span>
+                        </div>`;
+                });
+            });
+            container.innerHTML = html;
+        }
+        renderPriceList();
+
+
+        // --- Navegación: cambiar fondo al hacer scroll ---
+        const navbar = document.getElementById('navbar');
+        function handleNavScroll() {
+            if (window.scrollY > 60) {
+                navbar.classList.add('nav-solid');
+            } else {
+                navbar.classList.remove('nav-solid');
+            }
+        }
+        window.addEventListener('scroll', handleNavScroll, { passive: true });
+        handleNavScroll();
+
+
+        // --- Menú móvil ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        let menuOpen = false;
+
+        menuToggle.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            mobileMenu.classList.toggle('open', menuOpen);
+            menuIcon.className = menuOpen ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+        });
+
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuOpen = false;
+                mobileMenu.classList.remove('open');
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            });
+        });
+
+
+        // --- Scroll to top ---
+        const scrollTopBtn = document.getElementById('scroll-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        }, { passive: true });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+
+        // --- Animaciones al hacer scroll (IntersectionObserver) ---
+        const animatedElements = document.querySelectorAll('.animate-on-scroll');
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        animatedElements.forEach(el => observer.observe(el));
+
+
+        // --- Contadores animados ---
+        const counters = document.querySelectorAll('[data-count]');
+        let countersAnimated = false;
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !countersAnimated) {
+                    countersAnimated = true;
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-count'));
+                        const duration = 2000;
+                        const startTime = performance.now();
+
+                        function updateCounter(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            // Easing: ease-out cubic
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.round(eased * target);
+                            counter.textContent = current.toLocaleString('es-VE') + (target === 100 ? '%' : '+');
+                            if (progress < 1) {
+                                requestAnimationFrame(updateCounter);
+                            }
+                        }
+                        requestAnimationFrame(updateCounter);
+                    });
+                }
+            });
+        }, { threshold: 0.3 });
+
+        counters.forEach(c => counterObserver.observe(c));
+
+
+        // --- Estado abierto/cerrado ---
+        function updateStatus() {
+            const now = new Date();
+            const day = now.getDay(); // 0=domingo, 1=lunes...
+            const hour = now.getHours();
+            const minute = now.getMinutes();
+            const currentTime = hour * 60 + minute;
+            const openTime = 8 * 60; // 8:00 AM
+            const closeTime = 16 * 60; // 4:00 PM
+
+            const isOpen = day >= 1 && day <= 5 && currentTime >= openTime && currentTime < closeTime;
+            const dot = document.getElementById('status-dot');
+            const text = document.getElementById('status-text');
+            const badge = document.getElementById('status-badge');
+
+            if (isOpen) {
+                dot.className = 'w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse';
+                text.textContent = 'Abierto ahora';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-green-900/30 text-green-300';
+            } else {
+                dot.className = 'w-2.5 h-2.5 rounded-full bg-red-400';
+                text.textContent = 'Cerrado';
+                badge.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-red-900/30 text-red-300';
+            }
+        }
+        updateStatus();
+        // Actualizar cada minuto
+        setInterval(updateStatus, 60000);
+
+
+        // --- Año actual en footer ---
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+
+        // --- Cerrar menú móvil al redimensionar ---
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 1024 && menuOpen) {
+                menuOpen = false;
+                mobileMenu.classList.remove('open');
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            }
+        });
+    </script>
+
+</body>
+</html>
