@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DiarioExpress24 | Impresiones, Copias y Papelería</title>
-    <meta name="description" content="DiarioExpress24 - Tu centro de impresiones, fotocopias, escaneo, papelería, sellos y libros contables. Av. Andrés Bello, Caracas.">
+    <title>DiarioExpress24 | Publicaciones Mercantiles, Impresiones y Copias</title>
+    <meta name="description" content="DiarioExpress24 - Publicaciones mercantiles, libros contables, sellos automáticos, fotocopias, impresiones, SAREN y más. Av. Andrés Bello, Centro Andrés Bello, Caracas.">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -66,7 +66,6 @@
             font-family: 'Poppins', sans-serif;
         }
 
-        /* --- Animaciones --- */
         @keyframes fadeInUp {
             from { opacity: 0; transform: translateY(40px); }
             to { opacity: 1; transform: translateY(0); }
@@ -119,7 +118,6 @@
             transform: translateX(0);
         }
 
-        /* --- Hero --- */
         .hero-bg {
             background: linear-gradient(135deg, #052e16 0%, #14532d 40%, #166534 70%, #15803d 100%);
             background-size: 200% 200%;
@@ -145,7 +143,6 @@
             pointer-events: none;
         }
 
-        /* --- WhatsApp flotante --- */
         .whatsapp-float {
             position: fixed;
             bottom: 24px;
@@ -176,7 +173,6 @@
             z-index: -1;
         }
 
-        /* --- Scroll to top --- */
         .scroll-top-btn {
             position: fixed;
             bottom: 96px;
@@ -205,7 +201,6 @@
             background: var(--accent);
         }
 
-        /* --- Nav --- */
         .nav-solid {
             background: rgba(255,255,255,0.97) !important;
             box-shadow: 0 2px 20px rgba(0,0,0,0.08) !important;
@@ -215,7 +210,6 @@
         .nav-solid .nav-link:hover { color: var(--accent) !important; }
         .nav-solid .nav-logo { color: var(--fg) !important; }
 
-        /* --- Tarjetas servicio --- */
         .service-card {
             background: var(--card);
             border: 1px solid var(--border);
@@ -263,7 +257,6 @@
             color: white;
         }
 
-        /* --- Productos --- */
         .product-card {
             border-radius: 20px;
             overflow: hidden;
@@ -282,31 +275,6 @@
             transform: scale(1.05);
         }
 
-        /* --- Precios --- */
-        .price-row {
-            display: grid;
-            grid-template-columns: 1fr auto;
-            padding: 0.875rem 1.25rem;
-            border-bottom: 1px solid #f0fdf4;
-            transition: background 0.2s ease;
-            align-items: center;
-        }
-        .price-row:hover {
-            background: #f0fdf4;
-        }
-        .price-category {
-            background: linear-gradient(135deg, #14532d, #166534);
-            color: white;
-            padding: 0.75rem 1.25rem;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 600;
-            font-size: 0.95rem;
-            border-radius: 8px;
-            margin-bottom: 0.5rem;
-            margin-top: 0.5rem;
-        }
-
-        /* --- Contacto botones --- */
         .contact-btn {
             display: inline-flex;
             align-items: center;
@@ -326,7 +294,6 @@
             transform: translateY(0);
         }
 
-        /* --- Mobile menu --- */
         .mobile-menu {
             max-height: 0;
             overflow: hidden;
@@ -336,12 +303,10 @@
             max-height: 400px;
         }
 
-        /* --- Decoración giratoria --- */
         .deco-spin {
             animation: spin-slow 20s linear infinite;
         }
 
-        /* --- Reducir movimiento si el usuario lo prefiere --- */
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 animation-duration: 0.01ms !important;
@@ -362,7 +327,6 @@
     <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: transparent;">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 lg:h-20">
-                <!-- Logo -->
                 <a href="#inicio" class="nav-logo flex items-center gap-2 text-white transition-colors duration-300">
                     <div class="w-9 h-9 rounded-lg bg-brand-500 flex items-center justify-center">
                         <i class="fa-solid fa-print text-white text-sm"></i>
@@ -370,70 +334,70 @@
                     <span class="font-heading font-bold text-lg leading-tight">Diario<span class="text-brand-400">Express</span>24</span>
                 </a>
 
-                <!-- Links escritorio -->
                 <div class="hidden lg:flex items-center gap-8">
                     <a href="#inicio" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Inicio</a>
                     <a href="#servicios" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Servicios</a>
                     <a href="#productos" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Productos</a>
-                    <a href="#precios" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Precios</a>
                     <a href="#ubicacion" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Ubicación</a>
                     <a href="#contacto" class="nav-link text-white/90 hover:text-white text-sm font-medium transition-colors duration-200">Contacto</a>
                 </div>
 
-                <!-- CTA escritorio -->
-                <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido" target="_blank" rel="noopener"
+                <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20contactarlos%20para%20hacer%20una%20consulta" target="_blank" rel="noopener"
                    class="hidden lg:inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-xl font-heading font-semibold text-sm transition-all duration-200 hover:shadow-lg hover:shadow-brand-500/25">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    Enviar archivos
+                    Contactar por WhatsApp
                 </a>
 
-                <!-- Hamburger móvil -->
                 <button id="menu-toggle" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Abrir menú de navegación">
                     <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
                 </button>
             </div>
 
-            <!-- Menú móvil -->
             <div id="mobile-menu" class="mobile-menu lg:hidden">
                 <div class="pb-4 pt-2 space-y-1 border-t border-white/10">
                     <a href="#inicio" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Inicio</a>
                     <a href="#servicios" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Servicios</a>
                     <a href="#productos" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Productos</a>
-                    <a href="#precios" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Precios</a>
                     <a href="#ubicacion" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Ubicación</a>
                     <a href="#contacto" class="mobile-link block px-3 py-2.5 text-white/90 hover:text-white hover:bg-white/10 rounded-lg text-sm font-medium transition-colors">Contacto</a>
-                    <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido" target="_blank" rel="noopener"
+                    <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20contactarlos%20para%20hacer%20una%20consulta" target="_blank" rel="noopener"
                        class="block mx-3 mt-3 text-center bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-xl font-heading font-semibold text-sm transition-colors">
-                        <i class="fa-brands fa-whatsapp mr-2"></i>Enviar archivos por WhatsApp
+                        <i class="fa-brands fa-whatsapp mr-2"></i>Contactar por WhatsApp
                     </a>
                 </div>
             </div>
         </div>
     </nav>
 
+    <!-- ===================== BANNER CERRADO ===================== -->
+    <div id="closed-banner" class="fixed top-16 lg:top-20 left-0 right-0 z-40 bg-red-600 text-white text-center py-2.5 px-4 text-sm font-heading font-semibold transition-all duration-500" style="transform: translateY(-100%); opacity: 0;">
+        <i class="fa-solid fa-moon mr-2"></i>
+        Estamos cerrados ahora. Horario: Lunes a Viernes, 8:00 AM - 4:00 PM.
+        <a href="https://wa.me/584143304978?text=Hola%2C%20quiero%20hacer%20un%20pedido%20para%20ma%C3%B1ana" target="_blank" rel="noopener" class="underline ml-2 hover:text-red-200 transition-colors">Dejanos tu pedido por WhatsApp y lo preparamos al abrir.</a>
+    </div>
+
     <!-- ===================== HERO ===================== -->
     <section id="inicio" class="hero-bg min-h-screen flex items-center relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0 w-full">
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                <!-- Texto -->
                 <div class="relative z-10" style="animation: fadeInLeft 1s ease forwards;">
-                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-6">
+                    <div id="hero-status" class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-6">
                         <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
                         <span class="text-brand-300 text-sm font-medium">Abierto hoy de 8:00 AM a 4:00 PM</span>
                     </div>
                     <h1 class="font-heading font-900 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-[1.1] mb-6">
-                        Impresiones,<br>
-                        <span class="text-brand-400">Copias</span> y<br>
+                        Publicaciones<br>
+                        <span class="text-brand-400">Mercantiles</span> y<br>
                         mucho más.
                     </h1>
                     <p class="text-white/70 text-lg sm:text-xl max-w-lg mb-8 leading-relaxed font-light">
-                        Servicio rápido y profesional para tus documentos, libros contables, sellos y todo lo que necesites imprimir. Av. Andrés Bello, Caracas.
+                        Publicaciones mercantiles, libros contables, sellos automáticos, fotocopias, impresiones, SAREN y todo lo que necesitas. Centro Andrés Bello, Caracas.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20enviar%20archivos%20para%20imprimir" target="_blank" rel="noopener"
+                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20contactarlos%20para%20hacer%20una%20consulta" target="_blank" rel="noopener"
                            class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-2xl font-heading font-bold text-base transition-all duration-200 hover:shadow-xl hover:shadow-brand-500/30 hover:-translate-y-0.5">
                             <i class="fa-brands fa-whatsapp text-2xl"></i>
-                            Enviar archivos por WhatsApp
+                            Contactar por WhatsApp
                         </a>
                         <a href="#servicios" class="inline-flex items-center justify-center gap-2 border-2 border-white/30 hover:border-white/60 text-white px-8 py-4 rounded-2xl font-heading font-semibold text-base transition-all duration-200 hover:-translate-y-0.5">
                             Ver servicios
@@ -442,37 +406,32 @@
                     </div>
                 </div>
 
-                <!-- Elemento decorativo -->
                 <div class="hidden lg:flex items-center justify-center relative" style="animation: fadeInRight 1s ease 0.3s forwards; opacity:0;">
                     <div class="relative">
-                        <!-- Círculo decorativo -->
                         <div class="w-80 h-80 xl:w-96 xl:h-96 rounded-full border-2 border-brand-500/20 flex items-center justify-center deco-spin">
                             <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-brand-500/40"></div>
                             <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-brand-400/30"></div>
                             <div class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-brand-300/40"></div>
                         </div>
-                        <!-- Icono central -->
                         <div class="absolute inset-0 flex items-center justify-center">
                             <div class="w-48 h-48 xl:w-56 xl:h-56 rounded-3xl bg-white/5 backdrop-blur-sm border border-white/10 flex items-center justify-center">
-                                <i class="fa-solid fa-print text-7xl xl:text-8xl text-brand-400/60"></i>
+                                <i class="fa-solid fa-file-contract text-7xl xl:text-8xl text-brand-400/60"></i>
                             </div>
                         </div>
-                        <!-- Elementos flotantes -->
                         <div class="absolute -top-4 -right-4 w-20 h-20 rounded-2xl bg-brand-500/20 backdrop-blur-sm border border-brand-500/20 flex items-center justify-center" style="animation: float 4s ease-in-out infinite 0.5s;">
-                            <i class="fa-solid fa-file-lines text-2xl text-brand-300"></i>
-                        </div>
-                        <div class="absolute -bottom-4 -left-4 w-20 h-20 rounded-2xl bg-brand-500/20 backdrop-blur-sm border border-brand-500/20 flex items-center justify-center" style="animation: float 4s ease-in-out infinite 1s;">
                             <i class="fa-solid fa-stamp text-2xl text-brand-300"></i>
                         </div>
+                        <div class="absolute -bottom-4 -left-4 w-20 h-20 rounded-2xl bg-brand-500/20 backdrop-blur-sm border border-brand-500/20 flex items-center justify-center" style="animation: float 4s ease-in-out infinite 1s;">
+                            <i class="fa-solid fa-book text-2xl text-brand-300"></i>
+                        </div>
                         <div class="absolute top-1/2 -right-10 w-16 h-16 rounded-xl bg-brand-500/15 backdrop-blur-sm border border-brand-500/15 flex items-center justify-center" style="animation: float 3.5s ease-in-out infinite 1.5s;">
-                            <i class="fa-solid fa-book text-xl text-brand-300"></i>
+                            <i class="fa-solid fa-laptop-code text-xl text-brand-300"></i>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Ola inferior -->
         <div class="absolute bottom-0 left-0 right-0">
             <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full h-16 sm:h-20 lg:h-24">
                 <path d="M0 50C240 90 480 10 720 50C960 90 1200 10 1440 50V100H0V50Z" fill="#f0fdf4"/>
@@ -486,21 +445,40 @@
             <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
                 <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Lo que hacemos</span>
                 <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Nuestros Servicios</h2>
-                <p class="text-gray-600 text-lg leading-relaxed">Todo lo que necesitas en un solo lugar, con calidad profesional y atención rápida.</p>
+                <p class="text-gray-600 text-lg leading-relaxed">Todo lo que necesitas para tu empresa o negocio en un solo lugar.</p>
             </div>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Impresiones -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
+
+                <!-- 1. Publicaciones Mercantiles -->
                 <div class="service-card animate-on-scroll">
                     <div class="service-icon">
-                        <i class="fa-solid fa-print"></i>
+                        <i class="fa-solid fa-file-contract"></i>
                     </div>
-                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Impresiones BN / Color</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Impresiones en blanco y negro o a todo color con alta resolución y acabado profesional.</p>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Publicaciones Mercantiles</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Registro, modificación y publicaciones de actas mercantiles en el Registro de Comercio.</p>
                 </div>
 
-                <!-- Fotocopias -->
+                <!-- 2. Libros Contables -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.05s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Libros Contables</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Libros contables en forma continua, hojas sueltas y empastados. Juegos completos.</p>
+                </div>
+
+                <!-- 3. Sellos Automáticos -->
                 <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-stamp"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Sellos Automáticos</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Fabricación de sellos automáticos personalizados. Marca Colop, calidad garantizada.</p>
+                </div>
+
+                <!-- 4. Fotocopias -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.15s;">
                     <div class="service-icon">
                         <i class="fa-solid fa-copy"></i>
                     </div>
@@ -508,41 +486,33 @@
                     <p class="text-gray-500 text-sm leading-relaxed">Copias rápidas y nítidas en blanco y negro o color. Desde una hoja hasta miles.</p>
                 </div>
 
-                <!-- Escaneo -->
+                <!-- 5. Impresiones -->
                 <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
                     <div class="service-icon">
-                        <i class="fa-solid fa-scanner-image fa-solid fa-barcode"></i>
+                        <i class="fa-solid fa-print"></i>
                     </div>
-                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Escaneo</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Digitalización de documentos en alta calidad. Formato PDF, JPG y más.</p>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Impresiones</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Impresiones en blanco y negro o a todo color con alta resolución y acabado profesional.</p>
                 </div>
 
-                <!-- Papelería -->
-                <div class="service-card animate-on-scroll">
+                <!-- 6. Creación de Usuario y Clave SAREN -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.25s;">
                     <div class="service-icon">
-                        <i class="fa-solid fa-pen-ruler"></i>
+                        <i class="fa-solid fa-key"></i>
                     </div>
-                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Papelería</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Cuadernos, carpetas, sobres, resmas de papel y todo tipo de material de oficina.</p>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Usuario y Clave SAREN</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Creación y gestión de usuario y clave para el Sistema de Administración y Registro Empresarial.</p>
                 </div>
 
-                <!-- Sellos -->
-                <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                <!-- 7. Cargas de Documento -->
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.3s;">
                     <div class="service-icon">
-                        <i class="fa-solid fa-stamp"></i>
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
                     </div>
-                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Sellos</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Fabricación de sellos de goma personalizados. Marca Colop, calidad garantizada.</p>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Cargas de Documento</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Carga de documentos electrónicos en portales y sistemas obligatorios del Estado venezolano.</p>
                 </div>
 
-                <!-- Libros Contables -->
-                <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
-                    <div class="service-icon">
-                        <i class="fa-solid fa-book-open"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Libros Contables</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Libros contables en forma continua, hojas sueltas y empastados. Juegos completos.</p>
-                </div>
             </div>
         </div>
     </section>
@@ -570,10 +540,10 @@
                             <span class="w-10 h-10 rounded-lg bg-brand-100 flex items-center justify-center text-brand-700">
                                 <i class="fa-solid fa-stamp"></i>
                             </span>
-                            <h3 class="font-heading font-bold text-xl text-brand-950">Sellos Personalizados</h3>
+                            <h3 class="font-heading font-bold text-xl text-brand-950">Sellos Automáticos Colop</h3>
                         </div>
                         <p class="text-gray-500 leading-relaxed mb-4">Sellos de la marca Colop, fabricados a medida. Ideales para empresas, profesionales y negocios. Diferentes tamaños y modelos disponibles.</p>
-                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20interesa%20cotizar%20un%20sello%20personalizado" target="_blank" rel="noopener"
+                        <a href="https://wa.me/584143304978?text=Hola%2C%20me%20interesa%20cotizar%20un%20sello%20autom%C3%A1tico" target="_blank" rel="noopener"
                            class="inline-flex items-center gap-2 text-brand-600 font-heading font-semibold text-sm hover:text-brand-700 transition-colors">
                             Cotizar sello <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
@@ -634,58 +604,30 @@
         </div>
     </section>
 
-    <!-- ===================== LISTA DE PRECIOS ===================== -->
-    <section id="precios" class="py-20 lg:py-28 bg-brand-50">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
-                <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Transparencia total</span>
-                <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Lista de Precios</h2>
-                <p class="text-gray-600 text-lg leading-relaxed">Precios competitivos y justos. Los precios en libros contables se ajustan a la tasa BCV del día.</p>
-            </div>
-
-            <div class="bg-white rounded-2xl border border-brand-200 overflow-hidden shadow-lg shadow-brand-900/5 animate-on-scroll">
-                <!-- Encabezado de tabla -->
-                <div class="grid grid-cols-[1fr_auto] px-5 py-3 bg-brand-900 text-white">
-                    <span class="font-heading font-semibold text-sm">Servicio</span>
-                    <span class="font-heading font-semibold text-sm">Precio</span>
-                </div>
-                <!-- Los precios se generan dinámicamente con JavaScript -->
-                <div id="price-list-container"></div>
-                <!-- Nota -->
-                <div class="px-5 py-3 bg-brand-50 border-t border-brand-100">
-                    <p class="text-xs text-brand-700 flex items-start gap-2">
-                        <i class="fa-solid fa-circle-info mt-0.5 flex-shrink-0"></i>
-                        <span>Los precios de libros contables se calculan según la tasa BCV del día. Envía tu RIF o número de expediente para cotización exacta. Precios sujetos a cambios sin previo aviso.</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- ===================== UBICACIÓN ===================== -->
-    <section id="ubicacion" class="py-20 lg:py-28 bg-white">
+    <section id="ubicacion" class="py-20 lg:py-28 bg-brand-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
                 <span class="inline-block text-brand-600 font-heading font-semibold text-sm tracking-wider uppercase mb-3">Visítanos</span>
                 <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-brand-950 mb-4">Ubicación y Horario</h2>
-                <p class="text-gray-600 text-lg leading-relaxed">Estamos en Av. Andrés Bello, fácil acceso y estacionamiento cercano.</p>
+                <p class="text-gray-600 text-lg leading-relaxed">Centro Andrés Bello, Torre Oeste, diagonal a la Hermandad Gallega.</p>
             </div>
 
             <div class="grid lg:grid-cols-5 gap-8 lg:gap-12">
                 <!-- Mapa -->
                 <div class="lg:col-span-3 rounded-2xl overflow-hidden border border-brand-200 shadow-lg shadow-brand-900/5 animate-on-scroll from-left">
                     <iframe
-                        src="https://maps.google.com/maps?q=Av+Andres+Bello,+Caracas,+Venezuela&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        src="https://maps.google.com/maps?q=Centro+Andres+Bello+Torre+Oeste+Mariperez+Caracas&t=&z=16&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="400" style="border:0; display:block;"
                         allowfullscreen="" loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
-                        title="Mapa de ubicación DiarioExpress24 en Av. Andrés Bello, Caracas">
+                        title="Mapa de ubicación DiarioExpress24 en Centro Andrés Bello, Caracas">
                     </iframe>
                 </div>
 
                 <!-- Info -->
                 <div class="lg:col-span-2 animate-on-scroll from-right">
-                    <div class="bg-brand-50 rounded-2xl p-6 lg:p-8 border border-brand-200 h-full flex flex-col">
+                    <div class="bg-white rounded-2xl p-6 lg:p-8 border border-brand-200 h-full flex flex-col">
                         <h3 class="font-heading font-bold text-xl text-brand-950 mb-6">Información</h3>
 
                         <div class="space-y-5 flex-1">
@@ -695,7 +637,7 @@
                                 </div>
                                 <div>
                                     <p class="font-heading font-semibold text-brand-950 text-sm">Dirección</p>
-                                    <p class="text-gray-600 text-sm">Av. Andrés Bello, Caracas, Venezuela</p>
+                                    <p class="text-gray-600 text-sm">Av. Andrés Bello, Centro Andrés Bello, Torre Oeste PB Local N5, Maripérez, Caracas. Diagonal a la Hermandad Gallega.</p>
                                 </div>
                             </div>
 
@@ -716,8 +658,9 @@
                                     <i class="fa-solid fa-phone"></i>
                                 </div>
                                 <div>
-                                    <p class="font-heading font-semibold text-brand-950 text-sm">Teléfono</p>
-                                    <a href="tel:+584143304978" class="text-brand-600 hover:text-brand-700 text-sm font-medium transition-colors">+58 414-330-4978</a>
+                                    <p class="font-heading font-semibold text-brand-950 text-sm">Teléfonos</p>
+                                    <a href="tel:+584143304978" class="text-brand-600 hover:text-brand-700 text-sm font-medium transition-colors block">+58 414-330-4978</a>
+                                    <a href="tel:+582127930242" class="text-brand-600 hover:text-brand-700 text-sm font-medium transition-colors block">0212-793.0242</a>
                                 </div>
                             </div>
 
@@ -732,7 +675,6 @@
                             </div>
                         </div>
 
-                        <!-- Indicador de estado -->
                         <div class="mt-6 pt-5 border-t border-brand-200">
                             <div id="status-badge" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium">
                                 <span id="status-dot" class="w-2.5 h-2.5 rounded-full"></span>
@@ -762,7 +704,7 @@
                 <a href="https://wa.me/584143304978?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener"
                    class="contact-btn bg-[#25D366] hover:bg-[#20bd5a] text-white hover:shadow-xl hover:shadow-[#25D366]/30">
                     <i class="fa-brands fa-whatsapp text-2xl"></i>
-                    WhatsApp
+                    Contactar por WhatsApp
                 </a>
                 <a href="tel:+584143304978"
                    class="contact-btn bg-white/10 hover:bg-white/20 text-white border border-white/20 hover:border-white/40 hover:shadow-xl">
@@ -771,7 +713,17 @@
                 </a>
             </div>
 
-            <p class="text-brand-300/50 text-sm mt-8 animate-on-scroll" style="transition-delay: 0.3s;">
+            <div class="flex flex-col sm:flex-row gap-3 justify-center mt-5 animate-on-scroll" style="transition-delay: 0.25s;">
+                <a href="tel:+584143304978" class="text-brand-300/50 hover:text-brand-300 text-sm transition-colors">
+                    <i class="fa-solid fa-mobile-screen-button mr-1"></i> +58 414-330-4978
+                </a>
+                <span class="hidden sm:inline text-brand-300/20">|</span>
+                <a href="tel:+582127930242" class="text-brand-300/50 hover:text-brand-300 text-sm transition-colors">
+                    <i class="fa-solid fa-phone mr-1"></i> 0212-793.0242
+                </a>
+            </div>
+
+            <p class="text-brand-300/50 text-sm mt-6 animate-on-scroll" style="transition-delay: 0.35s;">
                 <i class="fa-solid fa-bolt mr-1"></i>
                 Respuesta promedio: menos de 5 minutos durante horario laboral
             </p>
@@ -782,7 +734,6 @@
     <footer class="bg-brand-950 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
-                <!-- Columna 1: Marca -->
                 <div class="sm:col-span-2 lg:col-span-1">
                     <a href="#inicio" class="flex items-center gap-2 mb-4">
                         <div class="w-9 h-9 rounded-lg bg-brand-500 flex items-center justify-center">
@@ -790,46 +741,46 @@
                         </div>
                         <span class="font-heading font-bold text-lg">Diario<span class="text-brand-400">Express</span>24</span>
                     </a>
-                    <p class="text-brand-200/50 text-sm leading-relaxed mb-4">Tu centro de impresiones, copias, escaneo, papelería, sellos y libros contables en Caracas.</p>
+                    <p class="text-brand-200/50 text-sm leading-relaxed mb-4">Tu centro de publicaciones mercantiles, libros contables, sellos automáticos, fotocopias, impresiones y trámites SAREN en Caracas.</p>
                     <p class="text-brand-200/30 text-xs">RIF: J-404027505</p>
                 </div>
 
-                <!-- Columna 2: Servicios -->
                 <div>
                     <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Servicios</h4>
                     <ul class="space-y-2.5">
-                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Impresiones BN/Color</a></li>
-                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Fotocopias</a></li>
-                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Escaneo</a></li>
-                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Papelería</a></li>
-                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Sellos</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Publicaciones Mercantiles</a></li>
                         <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Libros Contables</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Sellos Automáticos</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Fotocopias</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Impresiones</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Usuario y Clave SAREN</a></li>
+                        <li><a href="#servicios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Cargas de Documento</a></li>
                     </ul>
                 </div>
 
-                <!-- Columna 3: Enlaces -->
                 <div>
                     <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Enlaces</h4>
                     <ul class="space-y-2.5">
                         <li><a href="#inicio" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Inicio</a></li>
                         <li><a href="#productos" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Productos</a></li>
-                        <li><a href="#precios" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Precios</a></li>
                         <li><a href="#ubicacion" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Ubicación</a></li>
                         <li><a href="#contacto" class="text-brand-200/50 hover:text-brand-300 text-sm transition-colors">Contacto</a></li>
                     </ul>
                 </div>
 
-                <!-- Columna 4: Contacto -->
                 <div>
                     <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-brand-300 mb-4">Contacto</h4>
                     <ul class="space-y-3">
-                        <li class="flex items-center gap-3 text-brand-200/50 text-sm">
-                            <i class="fa-solid fa-location-dot text-brand-500 w-4 text-center"></i>
-                            Av. Andrés Bello, Caracas
+                        <li class="flex items-start gap-3 text-brand-200/50 text-sm">
+                            <i class="fa-solid fa-location-dot text-brand-500 w-4 text-center mt-0.5"></i>
+                            <span>Av. Andrés Bello, C.A.B. Torre Oeste PB Local N5, Maripérez, Caracas</span>
                         </li>
                         <li class="flex items-center gap-3 text-sm">
                             <i class="fa-solid fa-phone text-brand-500 w-4 text-center"></i>
-                            <a href="tel:+584143304978" class="text-brand-200/50 hover:text-brand-300 transition-colors">+58 414-330-4978</a>
+                            <div class="flex flex-col">
+                                <a href="tel:+584143304978" class="text-brand-200/50 hover:text-brand-300 transition-colors">+58 414-330-4978</a>
+                                <a href="tel:+582127930242" class="text-brand-200/50 hover:text-brand-300 transition-colors">0212-793.0242</a>
+                            </div>
                         </li>
                         <li class="flex items-center gap-3 text-sm">
                             <i class="fa-brands fa-whatsapp text-brand-500 w-4 text-center"></i>
@@ -844,7 +795,6 @@
             </div>
         </div>
 
-        <!-- Barra inferior -->
         <div class="border-t border-white/5">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="text-brand-200/30 text-xs text-center sm:text-left">
@@ -871,104 +821,6 @@
 
     <!-- ===================== JAVASCRIPT ===================== -->
     <script>
-        // ============================================================
-        // LISTA DE PRECIOS — FÁCIL DE MODIFICAR
-        // Solo edita este array para actualizar los precios.
-        // Cada objeto tiene: categoria (nombre del grupo)
-        // e items (array con nombre y precio de cada servicio).
-        // ============================================================
-        const precios = [
-            {
-                categoria: "Impresiones",
-                items: [
-                    { nombre: "Impresión BN (hoja suelta)", precio: "0,50 $" },
-                    { nombre: "Impresión Color (hoja suelta)", precio: "1,50 $" },
-                    { nombre: "Impresión BN (forma continua)", precio: "0,40 $" },
-                    { nombre: "Impresión a doble cara BN", precio: "0,80 $" },
-                ]
-            },
-            {
-                categoria: "Fotocopias",
-                items: [
-                    { nombre: "Fotocopia BN (hoja suelta)", precio: "0,30 $" },
-                    { nombre: "Fotocopia Color (hoja suelta)", precio: "1,00 $" },
-                    { nombre: "Fotocopias (100+ hojas BN)", precio: "0,25 $" },
-                    { nombre: "Fotocopias (500+ hojas BN)", precio: "0,20 $" },
-                ]
-            },
-            {
-                categoria: "Escaneo y Digitalización",
-                items: [
-                    { nombre: "Escaneo por hoja (BN)", precio: "0,50 $" },
-                    { nombre: "Escaneo por hoja (Color)", precio: "1,00 $" },
-                    { nombre: "Digitalización de legajo completo", precio: "Consultar" },
-                ]
-            },
-            {
-                categoria: "Papelería",
-                items: [
-                    { nombre: "Resma papel carta BN (500 hojas)", precio: "Consultar" },
-                    { nombre: "Resma papel carta Color (500 hojas)", precio: "Consultar" },
-                    { nombre: "Carpeta manila", precio: "Consultar" },
-                    { nombre: "Sobre carta", precio: "Consultar" },
-                ]
-            },
-            {
-                categoria: "Libros Contables (Tasa BCV)",
-                items: [
-                    { nombre: "Forma Continua 100 formularios", precio: "BCV x 35 / 40,60" },
-                    { nombre: "Actas Empastadas 100 hojas", precio: "BCV x 10 / 11,60" },
-                    { nombre: "Juego 5 Libros Empastados", precio: "BCV x 30 / 34,60" },
-                    { nombre: "Otros formatos contables", precio: "Consultar" },
-                ]
-            },
-            {
-                categoria: "Sellos",
-                items: [
-                    { nombre: "Sello Colop pequeño", precio: "Consultar" },
-                    { nombre: "Sello Colop mediano", precio: "Consultar" },
-                    { nombre: "Sello Colop grande", precio: "Consultar" },
-                    { nombre: "Recarga de tinta para sello", precio: "Consultar" },
-                ]
-            },
-            {
-                categoria: "Empastado y Encuadernación",
-                items: [
-                    { nombre: "Empastado simple", precio: "Consultar" },
-                    { nombre: "Empastado con lomo", precio: "Consultar" },
-                    { nombre: "Anillado (plástico/metal)", precio: "Consultar" },
-                ]
-            }
-        ];
-        // ============================================================
-        // FIN DE LA LISTA DE PRECIOS
-        // ============================================================
-
-
-        // --- Renderizar la lista de precios ---
-        function renderPriceList() {
-            const container = document.getElementById('price-list-container');
-            if (!container) return;
-
-            let html = '';
-            precios.forEach(cat => {
-                html += `<div class="price-category">${cat.categoria}</div>`;
-                cat.items.forEach(item => {
-                    const esConsultar = item.precio.toLowerCase() === 'consultar';
-                    html += `
-                        <div class="price-row">
-                            <span class="text-gray-700 text-sm">${item.nombre}</span>
-                            <span class="${esConsultar ? 'text-brand-600 font-medium' : 'text-brand-950 font-heading font-semibold'} text-sm whitespace-nowrap ml-4">
-                                ${esConsultar ? '<i class="fa-solid fa-circle-info mr-1 text-xs"></i>' : ''}${item.precio}
-                            </span>
-                        </div>`;
-                });
-            });
-            container.innerHTML = html;
-        }
-        renderPriceList();
-
-
         // --- Navegación: cambiar fondo al hacer scroll ---
         const navbar = document.getElementById('navbar');
         function handleNavScroll() {
@@ -994,7 +846,6 @@
             menuIcon.className = menuOpen ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
         });
 
-        // Cerrar menú al hacer clic en un enlace
         document.querySelectorAll('.mobile-link').forEach(link => {
             link.addEventListener('click', () => {
                 menuOpen = false;
@@ -1054,7 +905,6 @@
                         function updateCounter(currentTime) {
                             const elapsed = currentTime - startTime;
                             const progress = Math.min(elapsed / duration, 1);
-                            // Easing: ease-out cubic
                             const eased = 1 - Math.pow(1 - progress, 3);
                             const current = Math.round(eased * target);
                             counter.textContent = current.toLocaleString('es-VE') + (target === 100 ? '%' : '+');
@@ -1074,14 +924,16 @@
         // --- Estado abierto/cerrado ---
         function updateStatus() {
             const now = new Date();
-            const day = now.getDay(); // 0=domingo, 1=lunes...
+            const day = now.getDay();
             const hour = now.getHours();
             const minute = now.getMinutes();
             const currentTime = hour * 60 + minute;
-            const openTime = 8 * 60; // 8:00 AM
-            const closeTime = 16 * 60; // 4:00 PM
+            const openTime = 8 * 60;
+            const closeTime = 16 * 60;
 
             const isOpen = day >= 1 && day <= 5 && currentTime >= openTime && currentTime < closeTime;
+
+            // Badge de la sección Ubicación
             const dot = document.getElementById('status-dot');
             const text = document.getElementById('status-text');
             const badge = document.getElementById('status-badge');
@@ -1095,9 +947,32 @@
                 text.textContent = 'Cerrado';
                 badge.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-red-900/30 text-red-300';
             }
+
+            // Badge del Hero
+            const heroBadge = document.getElementById('hero-status');
+            if (heroBadge) {
+                if (isOpen) {
+                    heroBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span><span class="text-brand-300 text-sm font-medium">Abierto hoy de 8:00 AM a 4:00 PM</span>';
+                } else {
+                    heroBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-red-400"></span><span class="text-red-300 text-sm font-medium">Cerrado ahora — Reabrimos a las 8:00 AM</span>';
+                }
+            }
+
+            // Banner superior de CERRADO
+            const banner = document.getElementById('closed-banner');
+            if (banner) {
+                if (isOpen) {
+                    banner.style.transform = 'translateY(-100%)';
+                    banner.style.opacity = '0';
+                    banner.style.pointerEvents = 'none';
+                } else {
+                    banner.style.transform = 'translateY(0)';
+                    banner.style.opacity = '1';
+                    banner.style.pointerEvents = 'auto';
+                }
+            }
         }
         updateStatus();
-        // Actualizar cada minuto
         setInterval(updateStatus, 60000);
 
 
